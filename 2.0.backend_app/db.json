@@ -1,0 +1,35 @@
+[
+  {
+    "id": "root_01",
+    "tokens_clave": ["hola", "inicio", "ayuda", "sistema"],
+    "respuesta": "Sistema Holodinámico iniciado. Soy tu asistente de arquitectura de software. Latencia nominal: 0.0ms.",
+    "metadatos": { "peso": 1.0, "categoria": "system" },
+    "relaciones": ["arq_01", "pat_01"]
+  },
+  {
+    "id": "arq_01",
+    "tokens_clave": [
+      "arquitectura",
+      "modular",
+      "microservicios",
+      "aislamiento"
+    ],
+    "respuesta": "La arquitectura modular permite el aislamiento de fallos. Si un módulo cae, el sistema persiste (Resiliencia).",
+    "metadatos": { "peso": 0.9, "categoria": "knowledge" },
+    "relaciones": []
+  },
+  {
+    "id": "pat_01",
+    "tokens_clave": ["patrones", "diseño", "singleton", "factory", "strategy"],
+    "respuesta": "Los patrones de diseño son soluciones probadas. Uso Singleton para el Loader y Strategy para el Motor de Búsqueda.",
+    "metadatos": { "peso": 0.85, "categoria": "knowledge" },
+    "relaciones": ["root_01"]
+  },
+  {
+    "id": "err_01",
+    "tokens_clave": ["error", "falla", "bug", "problema"],
+    "respuesta": "Protocolo de contención de errores activado. El sistema es determinista y se recuperará.",
+    "metadatos": { "peso": 0.5, "categoria": "support" },
+    "relaciones": []
+  }
+]

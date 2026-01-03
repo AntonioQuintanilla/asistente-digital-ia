@@ -1,0 +1,15 @@
+/* Chat Central */
+.div-centro {
+  transition: box-shadow 0.3s ease;
+}
+.div-centro:hover {
+  box-shadow: 0 0 30px rgba(188, 19, 254, 0.2);
+}
+/* Scrollbar oculta pero funcional */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

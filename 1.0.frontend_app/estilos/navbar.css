@@ -1,0 +1,4 @@
+/* Aislamiento de estilos del Navbar */
+#navbar-main {
+  box-shadow: 0 4px 30px rgba(0, 255, 255, 0.1);
+}

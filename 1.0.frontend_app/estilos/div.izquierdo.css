@@ -1,0 +1,8 @@
+/* Panel Holográfico Izquierdo */
+.div-izquierdo {
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.8) 0%,
+    rgba(10, 11, 22, 0.9) 100%
+  );
+}
